@@ -1,0 +1,12 @@
+{"pages": {
+ "tunnel2|0": [["anlatici", 0.0, 0.55]], "tunnel2|1": [["anlatici", 0.92, 2.76]],
+ "stadium2|0": [["anlatici", 3.13, 3.87]], "stadium2|1": [["anlatici", 3.9, 5.64]],
+ "goal1|0": [["anlatici", 6.03, 7.82]], "goal1|1": [["anlatici", 8.19, 9.79]],
+ "facesad|0": [["anlatici", 10.10, 11.32]], "facesad|1": [["anlatici", 11.63, 13.20]],
+ "goal2|0": [["anlatici", 13.71, 14.80]], "goal2|1": [["anlatici", 15.10, 15.63]],
+ "halftime|0": [["anlatici", 16.08, 16.78]], "halftime|1": [["anlatici", 16.80, 19.41]],
+ "halftime|2": [["emre", 0.0, 1.50]], "halftime|3": [["emre", 1.73, 4.21]],
+ "msg|0": [["anlatici", 19.45, 21.70]], "msg|1": [["anlatici", 22.11, 23.45]], "msg|2": [["anlatici", 23.47, 24.95]],
+ "coach2|0": [["hoca", 0.0, 2.25]], "coach2|1": [["anlatici", 25.31, 26.46]], "coach2|2": [["anlatici", 26.74, 27.57]],
+ "facefinal|0": [["anlatici", 27.60, 29.94]], "facefinal|1": [["anlatici", 30.26, 33.09]]},
+ "end": [["anlatici", 33.59, 38.43]]}

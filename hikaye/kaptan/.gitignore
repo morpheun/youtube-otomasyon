@@ -1,0 +1,6 @@
+*.mp4
+*.wav
+story/fr*/
+story/prev*/
+story/vo*/clips/
+pub/grid*.jpg
