@@ -1,0 +1,97 @@
+[
+[
+"dawn|0",
+"anlatici",
+"İtiraf etmeye karar verdin."
+],
+[
+"dawn|1",
+"anlatici",
+"Cumartesi sabahı, federasyonun kapısındasın."
+],
+[
+"dawn|2",
+"anlatici",
+"Tam içeri girecekken..."
+],
+[
+"dawn|3",
+"emre",
+"Abi, dur!"
+],
+[
+"record|0",
+"emre",
+"O gece arabada telefonum kayıttaydı."
+],
+[
+"record|1",
+"emre",
+"Sesleri, plakayı... her şeyi kaydettim."
+],
+[
+"weigh|0",
+"anlatici",
+"Bu kayıtla adamları yakalatabilirsin."
+],
+[
+"weigh|1",
+"anlatici",
+"Ama kayıt ortaya çıkarsa, Emre'nin de suçu çıkar."
+],
+[
+"emre5|0",
+"emre",
+"Abi, bu sefer beni koruma."
+],
+[
+"emre5|1",
+"emre",
+"Ne karar verirsen, arkandayım."
+],
+[
+"emre5|2",
+"anlatici",
+"İlk kez, Emre seni koruyordu."
+],
+[
+"watch|0",
+"anlatici",
+"Telefonun titredi."
+],
+[
+"watch|1",
+"anlatici",
+"\"Federasyonun kapısındasın, kaptan.\""
+],
+[
+"watch|2",
+"anlatici",
+"\"Seni görüyoruz.\""
+],
+[
+"face5|0",
+"anlatici",
+"Kaydı teslim edersen, adamlar yakalanır."
+],
+[
+"face5|1",
+"anlatici",
+"Ama Emre de ceza alır."
+],
+[
+"face5|2",
+"anlatici",
+"Kaydı koz olarak tutarsan, Emre kurtulur."
+],
+[
+"face5|3",
+"anlatici",
+"Ama artık onlarla pazarlık ediyorsun."
+],
+[
+"end|0",
+"anlatici",
+"Sen olsan ne yapardın? Kaydı teslim mi ederdin, koz olarak mı tutardın? Yorumlara yaz."
+]
+]
