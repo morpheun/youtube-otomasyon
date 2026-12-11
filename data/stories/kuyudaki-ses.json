@@ -1,0 +1,44 @@
+{
+  "title_options": [
+    "40 Yıl Boyunca Kimse Bu Kuyuya Bakamadı",
+    "Rıza Dede 40 Yıl Sonra Kuyuda Neyi Buldu?",
+    "Gece 3'te Kuyudan Bir Çocuk Sesi Geliyordu"
+  ],
+  "thumb_text": "BENİ UNUTMA",
+  "hook": "Köydeki kuyudan her gece tam 3'te bir çocuk sesi geliyordu ve 40 yıldır kimse aşağı bakmaya cesaret edemedi.",
+  "description": "Köyün kuyusundan her gece aynı saatte bir ses yükseliyordu: \"Beni unutma.\" Yedi yaşındaki Elif feneri aşağı sarkıttığında 40 yıllık sır ortaya çıktı. Sence telefon açıldı mı? Yorumlara yaz.\n\n#hikaye #animasyon #kısahikaye",
+  "tags": ["kuyu", "köy hikayesi", "papağan", "duygusal hikaye", "ters köşe", "dede ve torun"],
+  "summary": "Bir köy kuyusundan 40 yıldır gelen 'Beni unutma' sesinin, şehre giden torununun dedesinin papağanına öğrettiği cümle olduğu ortaya çıkar.",
+  "theme": "duygusal, ters köşe sonlu hikaye",
+  "characters": "ELIF: a 7-year-old Turkish village girl with two dark brown braids, big curious brown eyes, wearing a red knitted cardigan over a white nightgown. RIZA DEDE: a kind 80-year-old Turkish man with a white mustache, flat cap, brown vest, gentle wrinkled face. THE PARROT: an old green parrot with a few grey feathers on its head and bright yellow eyes.",
+  "scenes": [
+    {
+      "narration": "Köydeki kuyudan her gece tam 3'te bir çocuk sesi geliyordu ve 40 yıldır kimse aşağı bakmaya cesaret edemedi.",
+      "image_prompt": "An old round stone well in a small Anatolian village square at night, thick mist, full moon, empty dusty street, wooden houses with dark windows, eerie but beautiful cinematic lighting, low camera angle looking at the well"
+    },
+    {
+      "narration": "Ta ki yedi yaşındaki Elif, dedesinin fenerini ipe bağlayıp kuyuya sarkıtana kadar.",
+      "image_prompt": "A 7-year-old girl with two dark brown braids in a red knitted cardigan over a white nightgown, standing on tiptoes at the edge of an old stone well at night, carefully lowering a glowing oil lantern on a rope into the darkness, warm lantern light on her determined face, moonlit mist around her"
+    },
+    {
+      "narration": "Ses yine geldi: \"Beni unutma.\" Elif titredi ama ipi bırakmadı.",
+      "image_prompt": "View from inside a deep dark stone well looking up, a glowing lantern descending on a rope toward the camera, mossy stone walls lit in warm orange, the small silhouette of a girl with braids peering down from the round opening against the moonlit sky"
+    },
+    {
+      "narration": "Fenerin ışığında iki küçük göz parladı. Bir çocuk değil… yaşlı, yeşil bir papağan!",
+      "image_prompt": "Close-up inside a stone well, an old green parrot with a few grey head feathers and bright yellow eyes sitting in a small niche in the mossy wall, lit by a warm lantern glow, surprised and gentle expression, magical cinematic lighting"
+    },
+    {
+      "narration": "Elif onu oyuncakçı Rıza Dede'ye götürdü. Dede papağanı görünce gözyaşlarını tutamadı.",
+      "image_prompt": "A cozy old wooden toy workshop full of handmade wooden toys, an 80-year-old man with a white mustache, flat cap and brown vest holding an old green parrot gently in his hands with tears in his eyes, a small girl with braids in a red cardigan standing beside him smiling, warm morning light from a window"
+    },
+    {
+      "narration": "Kırk yıl önce şehre giden torunu, giderken ona tek bir cümle öğretmişti. Papağan o gece kaçmış ve her gece o saatte aynı cümleyi tekrarlamıştı.",
+      "image_prompt": "Sepia-toned nostalgic flashback scene, a 10-year-old boy with a small suitcase whispering to a young green parrot on a wooden perch in a village house doorway, an old bus waiting on a dirt road in the background, soft dreamy light"
+    },
+    {
+      "narration": "O gece Rıza Dede, yıllar sonra torununu aradı. Sence telefon açıldı mı? Yorumlara yaz.",
+      "image_prompt": "An 80-year-old man with a white mustache and flat cap holding an old rotary telephone to his ear, an old green parrot sitting on his shoulder, hopeful emotional expression, sunrise light through a village house window, warm and touching atmosphere"
+    }
+  ]
+}

@@ -11,6 +11,10 @@ on:
         description: "YouTube'a yüklensin mi?"
         type: boolean
         default: true
+      story:
+        description: "Hazır senaryo dosyası (ör. data/stories/kuyudaki-ses.json). Boş = Claude yeni hikaye yazar"
+        type: string
+        default: ""
 
 permissions:
   contents: write   # data/history.json'u geri kaydetmek için
@@ -44,12 +48,26 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          STORY: ${{ inputs.story }}
+          UPLOAD: ${{ github.event_name != 'workflow_dispatch' || inputs.upload }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" != "true" ]; then
-            python main.py --no-upload
-          else
-            python main.py
-          fi
+          ARGS=""
+          if [ -n "$STORY" ]; then ARGS="$ARGS --story $STORY"; fi
+          if [ "$UPLOAD" != "true" ]; then ARGS="$ARGS --no-upload"; fi
+          python main.py $ARGS
+
+      - name: Önizleme (yüklenmeyen videoyu 'onizleme' dalına koy)
+        if: github.event_name == 'workflow_dispatch' && !inputs.upload
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          mkdir -p /tmp/onizleme && cp output/*.mp4 output/*.json /tmp/onizleme/ 2>/dev/null || true
+          git fetch origin onizleme 2>/dev/null && git checkout -B onizleme origin/onizleme || git checkout --orphan onizleme
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp /tmp/onizleme/* .
+          printf '# Önizlemeler\nYüklenmeden önce kontrol edilen videolar.\n' > README.md
+          git add -A && git commit -qm "Önizleme ${{ github.run_number }} [skip ci]" && git push -f origin onizleme
 
       - name: Videoyu indirilebilir sakla (7 gün)
         if: always()
@@ -61,6 +79,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Geçmişi kaydet (aynı hikaye tekrar yazılmasın)
+        if: github.event_name != 'workflow_dispatch' || inputs.upload
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
