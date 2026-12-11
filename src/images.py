@@ -27,12 +27,17 @@ def _pollinations(prompt: str, w: int, h: int, seed: int, model: str) -> bytes:
     return r.content
 
 
-def generate_image(prompt: str, out_path: str, cfg: dict, seed: int, retries: int = 4) -> str:
+def generate_image(prompt: str, out_path: str, cfg: dict, seed: int, retries: int = 7) -> str:
+    """Servis yoğunken (503/429) bekleyip tekrar dener; sonraki denemelerde daha küçük
+    boyut ister (sonra 1080x1920'ye büyütülür), son çarede daha hızlı 'turbo' modeli dener."""
     w, h = cfg["width"], cfg["height"]
+    model = cfg.get("pollinations_model", "flux")
     last = None
     for attempt in range(retries):
+        k = 1.0 if attempt < 3 else 0.7
+        m = model if attempt < retries - 1 else "turbo"
         try:
-            data = _pollinations(prompt, w, h, seed + attempt, cfg.get("pollinations_model", "flux"))
+            data = _pollinations(prompt, int(w * k) // 8 * 8, int(h * k) // 8 * 8, seed + attempt, m)
             tmp = out_path + ".raw"
             with open(tmp, "wb") as f:
                 f.write(data)
@@ -41,7 +46,8 @@ def generate_image(prompt: str, out_path: str, cfg: dict, seed: int, retries: in
             return out_path
         except Exception as e:
             last = e
-            time.sleep(8 * (attempt + 1) + random.random() * 3)
+            print(f"   görsel denemesi {attempt + 1}/{retries} başarısız: {str(e)[:120]}")
+            time.sleep(min(60, 10 * (attempt + 1)) + random.random() * 5)
     raise RuntimeError(f"Görsel üretilemedi: {last}")
 
 
