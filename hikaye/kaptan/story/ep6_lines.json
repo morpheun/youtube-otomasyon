@@ -1,0 +1,112 @@
+[
+[
+"office|0",
+"anlatici",
+"Kaydı teslim ettin."
+],
+[
+"office|1",
+"anlatici",
+"Müfettiş kaydı iki kez dinledi."
+],
+[
+"office|2",
+"anlatici",
+"Sonra plakayı sisteme yazdı."
+],
+[
+"match|0",
+"anlatici",
+"Plaka, on bir şüpheli maçla eşleşti."
+],
+[
+"match|1",
+"anlatici",
+"Mesele sadece senin takımın değildi."
+],
+[
+"raid|0",
+"anlatici",
+"O gece siyah araba durduruldu."
+],
+[
+"raid|1",
+"anlatici",
+"Üç kişi gözaltına alındı."
+],
+[
+"emre6|0",
+"emre",
+"Bir sezon men cezası aldım."
+],
+[
+"emre6|1",
+"emre",
+"Ama yıllardır ilk kez rahat uyuyacağım."
+],
+[
+"emre6|2",
+"emre",
+"Sen benim için yeterince yaptın abi."
+],
+[
+"msg6|0",
+"anlatici",
+"Telefonun titredi. Bu sefer müfettiş."
+],
+[
+"msg6|1",
+"anlatici",
+"\"Derbi günü şikeyi biliyor muydun?\""
+],
+[
+"memory|0",
+"anlatici",
+"Biliyordun."
+],
+[
+"memory|1",
+"anlatici",
+"Derbiden önce Emre'yi koridorda duymuştun."
+],
+[
+"memory|2",
+"anlatici",
+"Ve susmuştun."
+],
+[
+"coach6|0",
+"hoca",
+"Kaptan, yarın küme maçı var!"
+],
+[
+"coach6|1",
+"hoca",
+"Seni sahada istiyorum!"
+],
+[
+"face6|0",
+"anlatici",
+"Her şeyi anlatırsan, sen de ceza alırsın."
+],
+[
+"face6|1",
+"anlatici",
+"Yarın sahaya çıkamazsın."
+],
+[
+"face6|2",
+"anlatici",
+"Saklarsan, Emre tek başına yanar."
+],
+[
+"face6|3",
+"anlatici",
+"Ve bu sır seninle kalır."
+],
+[
+"end|0",
+"anlatici",
+"Sen olsan ne yapardın? Her şeyi anlatır mıydın, sırrı saklar mıydın? Yorumlara yaz."
+]
+]
