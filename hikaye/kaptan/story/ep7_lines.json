@@ -1,0 +1,102 @@
+[
+[
+"reply|0",
+"anlatici",
+"Sırrı saklamaya karar verdin."
+],
+[
+"reply|1",
+"anlatici",
+"Müfettişe tek satır yazdın: \"Hayır, bilmiyordum.\""
+],
+[
+"kick|0",
+"anlatici",
+"Pazar akşamı, küme maçı."
+],
+[
+"kick|1",
+"anlatici",
+"Kalede Emre yoktu."
+],
+[
+"kick|2",
+"anlatici",
+"Yerine on sekiz yaşında bir çocuk çıktı."
+],
+[
+"goal7|0",
+"anlatici",
+"Doksan dakika boyunca skor değişmedi."
+],
+[
+"goal7|1",
+"anlatici",
+"Doksan üçüncü dakikada, golü sen attın."
+],
+[
+"goal7|2",
+"anlatici",
+"Takım ligde kaldı."
+],
+[
+"celeb|0",
+"anlatici",
+"Herkes seni omuzlarda taşıdı."
+],
+[
+"celeb|1",
+"anlatici",
+"Ama sen sevinemedin."
+],
+[
+"call7|0",
+"anlatici",
+"Gece yarısı telefonun çaldı. Arayan Emre'ydi."
+],
+[
+"emre7|0",
+"emre",
+"Abi, müfettiş beni yarın çağırdı."
+],
+[
+"emre7|1",
+"emre",
+"Senin bilip bilmediğini soracak."
+],
+[
+"emre7|2",
+"emre",
+"Yalan söylersem, cezam iki sezona çıkar."
+],
+[
+"emre7|3",
+"emre",
+"Ne dersen onu yapacağım abi."
+],
+[
+"face7|0",
+"anlatici",
+"Doğruyu söyle dersen, sen de ceza alırsın."
+],
+[
+"face7|1",
+"anlatici",
+"Attığın gol de tartışılır."
+],
+[
+"face7|2",
+"anlatici",
+"Beni koru dersen, Emre iki sezon oynayamaz."
+],
+[
+"face7|3",
+"anlatici",
+"Ve Emre senin için yalan söylemiş olur."
+],
+[
+"end|0",
+"anlatici",
+"Sen olsan ne yapardın? Emre'ye doğruyu söyle mi derdin, beni koru mu? Yorumlara yaz."
+]
+]
