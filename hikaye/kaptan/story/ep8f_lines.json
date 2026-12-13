@@ -1,0 +1,17 @@
+[
+["statement|0", "emre", "Kaptan hiçbir şey bilmiyordu."],
+["statement|1", "anlatici", "Emre, senin için yalan söyledi."],
+["verdict|0", "anlatici", "Cezası, iki sezona çıktı."],
+["cctv|0", "anlatici", "Akşam, müfettişten bir fotoğraf geldi."],
+["cctv|1", "anlatici", "Koridor kamerası. Derbi günü. Sen."],
+["msg8|0", "anlatici", "\"Emre yalan söylediyse, cezası ömür boyu men.\""],
+["msg8|1", "anlatici", "\"Kendin gelirsen, Emre'ye yardımı olur.\""],
+["door|0", "anlatici", "Sabah dokuzda, müfettişin kapısındaydın."],
+["confess|0", "anlatici", "Her şeyi anlattın. Koridoru, zarfı, sessizliğini."],
+["verdict2|0", "anlatici", "Emre ömür boyu men yemedi."],
+["verdict2|1", "anlatici", "Sen de bir sezon men aldın. Kaptanlık bandını bıraktın."],
+["final|0", "anlatici", "İki sezon sonra, ikiniz de sahaya döndünüz."],
+["final|1", "emre", "Kaptan her şeyi biliyordu."],
+["final|2", "emre", "Ama sonunda doğruyu söyledi."],
+["end|0", "anlatici", "Kaptanın hikâyesi bitti. Sen olsan ne yapardın? Yorumlara yaz."]
+]

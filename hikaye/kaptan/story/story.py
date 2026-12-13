@@ -9,6 +9,7 @@ W, H = 720, 1280            # output
 SS = 2                      # supersampling
 SW, SH = W * SS, H * SS     # drawing canvas
 FPS = 30
+FADE_IN = 0.3   # opening fade from black (0 = start on a full frame)
 FONT_BLACK = '/usr/share/fonts/opentype/inter/Inter-Black.otf'
 FONT_BOLD = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
 FONT_XB = '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
@@ -760,7 +761,7 @@ def render_frame(n, out):
         if p['t0'] <= t < p['t1']:
             draw_captions(fr, p, t)
     draw_hud(fr, sc['hud'], sc['label'], t, local)
-    fade = smooth(t / 0.3) * (1 - smooth((t - (TOTAL - 0.4)) / 0.4))
+    fade = (smooth(t / FADE_IN) if FADE_IN else 1.0) * (1 - smooth((t - (TOTAL - 0.4)) / 0.4))
     if fade < 1: fr = Image.blend(Image.new('RGBA', (W, H), (0, 0, 0, 255)), fr, fade)
     fr.convert('RGB').save(f'{out}/{n:05d}.jpg', quality=93)
 
