@@ -1,0 +1,16 @@
+[
+{"out":"01_kanca.mp3","text":"Kapı açıldı. Karşında, sen vardın.","rate":"+4%"},
+{"out":"02_once.mp3","text":"Üç dakika önce. Gece yarısı eve dönüyorsun.","rate":"+14%"},
+{"out":"03_bas.mp3","text":"Asansöre bindin. Yediye bastın.","rate":"+12%"},
+{"out":"04_durmadi.mp3","text":"Ama asansör, yedide durmadı.","rate":"+8%"},
+{"out":"05_say.mp3","text":"On. On bir. On iki.","rate":"+0%"},
+{"out":"06_bina.mp3","text":"Bu bina, on iki katlı.","rate":"+2%"},
+{"out":"07_onuc.mp3","text":"On üç.","rate":"-8%","pitch":"-8Hz"},
+{"out":"08_acildi.mp3","text":"Kapı açıldı. Karşında, sen vardın.","rate":"+6%"},
+{"out":"09_ikiz.mp3","text":"Çabuk in! Asansör düşecek!","rate":"+22%","pitch":"+22Hz"},
+{"out":"10_telefon.mp3","text":"O anda telefonun titredi. Mesaj, kendi numarandan.","rate":"+12%"},
+{"out":"11_mesaj.mp3","text":"Sakın inme. O, ben değilim.","rate":"-4%","pitch":"-14Hz"},
+{"out":"12_halat.mp3","text":"Halat kopuyor. Kapı kapanıyor.","rate":"+14%"},
+{"out":"13_secim.mp3","text":"İner misin? Yoksa kalır mısın?","rate":"+4%"},
+{"out":"14_yaz.mp3","text":"Yorumlara yaz.","rate":"+6%"}
+]
