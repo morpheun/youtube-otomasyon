@@ -39,7 +39,8 @@ Minik Kaleci fikrini araştırmanın en güçlü örneğiyle birleştiriyoruz.
 - **Baba:** iri, bıyıklı, terlikli, iyi niyetli ama sakar. Her felaketi o başlatır.
 - **Tek cümle:** Baba bir şeyi uçurur, Minik onu kurtarır.
 - **Görüntü:** 3D, büyük gözlü, parlak renkli. Viral kapakların neredeyse hepsi 3D; düz 2D çizimden buraya geçiyoruz.
-- **Süre:** 12-25 saniye. Konuşma yok, bölüm numarası yok.
+- **Dil:** Türkçe. Başlık, ekran yazısı ve replikler Türkçe. Video başına en fazla 3-4 kısa replik; olay sesi kapalıyken de anlaşılmalı.
+- **Süre:** 12-25 saniye. Anlatıcı yok, bölüm numarası yok.
 - **Hedef:** aile ve genel izleyici. Bebek/okul öncesi içeriğe kaymıyoruz; "çocuklara özel" sayılan videolarda yorum ve kişisel reklam kapanır.
 
 ## 4. 12 videoluk test: üç fikir türü, dörder video
@@ -78,16 +79,17 @@ Minik Kaleci fikrini araştırmanın en güçlü örneğiyle birleştiriyoruz.
 
 | Süre | Görüntü | Ses |
 |---|---|---|
-| 0-1 | Top vazoya bir karış; Minik havada uçuyor, eldivenler açık; arkada baba bir ayağı havada donmuş | Vuruş + cam titremesi |
-| 1-2,5 | Babanın yüzüne yakınlaşma, terliği ayağından düşer | Sessizlik, yutkunma |
+| 0-1 | Top vazoya bir karış; Minik havada uçuyor, eldivenler açık; arkada baba bir ayağı havada donmuş | Vuruş + cam titremesi. Minik: "Babaaa!" |
+| 1-2,5 | Babanın yüzüne yakınlaşma, terliği ayağından düşer | Baba (fısıltı): "Eyvah... annenin vazosu!" |
 | 2,5-5 | Minik topu tutar ama sehpaya çarpar, vazo sallanmaya başlar | Tın... tın... |
 | 5-8 | Vazo devrilir; Minik topu bırakıp kayarak dalar | Kayma sesi |
-| 8-10 | Vazo eldivenin ucunda durur. Baba ile Minik nefes verir | "Ohh" |
+| 8-10 | Vazo eldivenin ucunda durur. Baba ile Minik nefes verir | Minik: "Kurtardım!" |
 | 10-12 | Baba sevinçle beşlik çakar, vazo havaya fırlar | Şak! |
-| 12-14 | İkisi birden yakalar. Kapıda annenin gölgesi belirir | Kapı gıcırtısı |
+| 12-14 | İkisi birden yakalar. Kapıda annenin gölgesi belirir | Kapı gıcırtısı. Anne: "Ne oluyor orada?" |
 | 14-16 | Baba suçu gizlemek için topu arkasına teper; top duvardan seker, **ilk kareyle aynı kadraj** | Aynı vuruş sesi |
 
-**Başlık:** Dad vs Mom's Vase 😳🧤 (Türkçe çeviri: Babam Annemin Vazosuna Karşı)
+**Başlık:** Babam Annemin Vazosuna Şut Çekti 😳
+**Ekran yazısı (ilk 2 sn):** ANNEM GÖRMESİN!
 **İlk kare istemi:** Stylized 3D animated film look, vertical 9:16, bright Turkish living room. A tiny boy with oversized bright orange goalkeeper gloves and a plain royal-blue jersey, messy dark-brown hair, big round eyes, diving through the air toward a soccer ball inches away from a tall porcelain vase. Behind him a big father with a thick black mustache, white undershirt, striped pajama pants and one slipper, frozen mid-kick with a horrified face. No text, no logos.
 
 ## 7. Takvim ve karar
