@@ -3,7 +3,7 @@
 **Tek cümle:** 12 katlı binada asansör 13. katta durur; kapıda sen varsındır. İzleyici her bölümde iki seçenekten birini seçer.
 
 - Türkçe, 35-40 saniye, dikey. Anlatıcı izleyiciye "sen" der. Aile dostu gerilim: kan yok, şiddet yok.
-- 3D modeller, ışık, kamera ve efekt sesleri kodla yapılır. Anlatım: kanalın ücretsiz Ahmet sesi (edge-tts). ElevenLabs yok.
+- 3D modeller, ışık, kamera ve efekt sesleri kodla yapılır. Anlatım ElevenLabs: anlatıcı Can Celikay, ikiz ve mesaj Yunus Demir (`eleven.py`). Sesleri değiştirme.
 - Başlıkta bölüm numarası yerine olay yazılır. Yeni izleyici önceki bölümü bilmeden de anlamalı.
 
 ## Gizli gerçek (izleyiciye 5. bölüme kadar söylenmez)
@@ -42,4 +42,4 @@
 - Karakterler ve mekânlar `dunya.js` içinde hazır; yeni bölüm için `bolumN/` altında replikler, zaman ve sahne yazılır.
 
 ## Üretim
-`THREE_DIR=<three+esbuild klasörü> node render.js bolum1 KARELER` (24 fps, ~25 dk) · `python3 tts.py bolum1/replikler.json SES` · `python3 bolum1/ses.py SES ses.wav` · ffmpeg ile birleştir.
+`THREE_DIR=<three+esbuild klasörü> node render.js bolum1 KARELER` (24 fps, ~25 dk) · `python3 eleven.py bolum1 SES` (yedek, ücretsiz: `tts.py`) · `python3 bolum1/ses.py SES ses.wav` · ffmpeg ile birleştir.

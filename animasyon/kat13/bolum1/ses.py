@@ -75,6 +75,24 @@ for k,z in Z.items():
     if k=='DUR':continue
     f=[f for f in os.listdir(D) if f.startswith(z['k']) and f.endswith('.wav')][0];w=wave.open(f'{D}/{f}');y=np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768;y=y/abs(y).max()
     if k=='mesaj':e=np.zeros(len(y)+9000);e[:len(y)]=y;e[4400:4400+len(y)]+=y*.35;e[8800:8800+len(y)]+=(y*.18)[:len(e)-8800];y=e
-    add(vo,y,z['v'],.95)
+    # cümleleri ekrandaki yazının geldiği ana oturt
+    d=z['t1']-z['v'];w3=(z['t1']-z['t0'])/3
+    H={'kanca':[.36*d],'giris':[.42*d],'bas':[.5*d],'gec':[.4*d],'acil':[.44*d],'ikiz':[.4*d],'tel':[.47*d],'mesaj':[1.0],'halat':[.5*d],'secim':[.5*d],'say':[z['t0']+w3-z['v']+.04,z['t0']+2*w3-z['v']+.04]}.get(k,[])
+    e=np.convolve(abs(y),np.ones(900)/900,'same');q=e<.025;g=[];i=0
+    while i<len(q):
+        if q[i]:
+            j=i
+            while j<len(q) and q[j]:j+=1
+            if i>5000 and j<len(q)-3000:g.append((j-i,i,j))
+            i=j
+        else:i+=1
+    g=sorted(sorted(g)[::-1][:len(H)],key=lambda r:r[1])
+    if len(g)<len(H):print('bölünemedi',k);H=[]
+    cut=[0]+[(r[1]+r[2])//2 for r in g[:len(H)]]+[len(y)];pos=0
+    for n,h in enumerate([0]+H):
+        c=y[cut[n]:cut[n+1]].copy();f=min(300,len(c)//4);c[:f]*=np.linspace(0,1,f);c[-f:]*=np.linspace(1,0,f)
+        lead=(np.argmax(e[cut[n]:cut[n+1]]>.03))/SR if n else 0;st=max(z['v']+h-lead,pos);add(vo,c,st,.95);pos=st+len(c)/SR
+        if n:print(k,'yazı',round(z['v']+h,2),'ses',round(st+lead,2))
+    if pos>z['t1']+.05:print('TAŞIYOR',k,round(pos-z['t1'],2))
 env=np.convolve(abs(vo),np.ones(5000)/5000,'same');m=(fx*.5+amb*.5+r)*(1-.6*np.minimum(1,env*6))+vo*.95;m=np.tanh(m*1.1);m[-700:]*=np.linspace(1,0,700)
 w=wave.open(OUT,'wb');w.setparams((1,2,SR,0,'NONE',''));w.writeframes((m/abs(m).max()*31000).astype(np.int16).tobytes());w.close();print('tamam',DUR)
