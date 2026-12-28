@@ -1,5 +1,7 @@
 # Viral animasyon araştırması ve kanal planı (28 Aralık 2026)
 
+> **Güncel plan:** `nis-kac-olursa-tutar.md` (2D, kodla çizilen, Türkçe). Aşağıdaki 3D ve video listesi kısımları geçersiz.
+
 **Neye bakıldı:** 1 milyonu geçen ve kendi kanalının normalini en az 3 kat aşan 73 Shorts (çoğu Ekim-Aralık 2026), 18 kapak karesi, 10 kanalın görünen son Shorts listesi (en fazla 48'er video).
 **Neye bakılamadı:** Videoların kendisi izlenmedi, yorumlar ve bu kanalların izleyici tutma grafikleri görülmedi. "Neden" kısımları başlık, kapak ve sayılardan çıkarımdır. Liste yalnızca kazananları içerir.
 

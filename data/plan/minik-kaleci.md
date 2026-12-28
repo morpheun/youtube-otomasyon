@@ -1,5 +1,7 @@
 # Yeni niş: MİNİK KALECİ (Tiny Keeper)
 
+> **Güncel plan:** `nis-kac-olursa-tutar.md` (2D, kodla çizilen, Türkçe). Aşağıdaki 3D ve video listesi kısımları geçersiz.
+
 > **Güncel test planı:** [viral-animasyon-plani.md](viral-animasyon-plani.md). Araştırmadan sonra Baba karakteri eklendi ve 10 videoluk test 12 videoya çıktı. Videolar **Türkçe** olacak; aşağıdaki "konuşma yok" ve İngilizce başlık notları artık geçerli değil.
 
 **Tek cümle:** Dev eldivenli minicik bir kaleci, her videoda kaleye gelen imkânsız bir şeyi beklenmedik bir yolla durdurur. Konuşma yok, 12-20 saniye, her video tek başına anlaşılır.
