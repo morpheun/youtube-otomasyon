@@ -1,5 +1,7 @@
 # Yeni niş: MİNİK KALECİ (Tiny Keeper)
 
+> **Güncel test planı:** [viral-animasyon-plani.md](viral-animasyon-plani.md). Araştırmadan sonra Baba karakteri eklendi ve 10 videoluk test 12 videoya çıktı.
+
 **Tek cümle:** Dev eldivenli minicik bir kaleci, her videoda kaleye gelen imkânsız bir şeyi beklenmedik bir yolla durdurur. Konuşma yok, 12-20 saniye, her video tek başına anlaşılır.
 
 Kaynaklar: Yunus Aydın'ın 4.221 Shorts incelemesi (youtu.be/JpNhAkG8QEM) ve kanalın vidIQ verisi (28 Aralık 2026).
