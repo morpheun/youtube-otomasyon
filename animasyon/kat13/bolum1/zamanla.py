@@ -1,6 +1,6 @@
 import json,subprocess,wave,numpy as np
 import sys
-S=sys.argv[1]+'/'  # oyun.py çıktı klasörü (stt.json: scribe_v1 dökümü);SR=44100
+S=sys.argv[1]+"/";SR=44100  # oyun.py çıktı klasörü; stt.json = scribe_v1 dökümü
 w=wave.open(S+'tam_.wav');y=np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768
 W=[(a['text'],a['start'],a['end'])for a in json.load(open(S+'stt.json'))['words'] if a['type']=='word']
 e=np.sqrt(np.convolve(y**2,np.ones(2205)/2205,'same'))
