@@ -83,6 +83,7 @@ function ciz(t){yer();tL.visible=t>=Z.pecete[0]&&t<Z.pecete[1];drawWin(t);TB.vis
   look(mix([.0,1.3,-1.45],[0,1.22,-1.0],sm(k)),mix([0,1.06,.7],[.0,1.08,.7],sm(k)),lerp(56,54,k),.02)}
  else{const u=t-Z.bos[0],k=q('bos');Ta.visible=Na.visible=Se.visible=false;key.intensity=2.6;rimB.intensity=8;const s=cl(u/.4);
   const y=u>1.35,z=sm(seg(u,1.7,2.0));K.pose({...KOR,pup:y?.75:.5,gx:y?lerp(0,-.8,sm(seg(u,2.3,2.5))):Math.sin(u*4.6)*.75,gy:.0,hy:y?0:Math.sin(u*4.6)*.08,hx:.02,mw:y?lerp(.034,.075,z):.04,mh:y&&u<1.7?.026:0,mc:y?1.9:-.9,bry:y?1.0:1.25,brr:y?-.3:-.6,low:y?.3*z:0,...ELL,Lh:'yumruk',Rh:'yumruk',y:Math.sin(t*30)*.0015});look(mix([0,1.22,.62],[0,1.2,.34],sm(k)),mix([0,.98,-.8],[0,.97,-.8],sm(k)),44,Math.sin(t*1.5)*.012)}
+ steam.forEach(([s])=>{s.visible=s.getWorldPosition(V(0,0,0)).distanceTo(cam.position)>.75}); // yakın buhar AO'da siyah kutu olur
  co.render()}
 const ust=katman(Z);const cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
 window.DUR=Z.bos[1];window.go=t=>{ciz(t);x.imageSmoothingQuality='high';x.drawImage(rn.domElement,0,0,W,H);const g=x.createRadialGradient(W/2,H*.48,W*.5,W/2,H*.5,H*.64);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(10,4,0,.55)');x.fillStyle=g;x.fillRect(0,0,W,H);ust(x,t);return cv.toDataURL('image/jpeg',.94)};window.ready=1;
