@@ -1,5 +1,5 @@
 # BİLET
-**20 bölümlük 3D Shorts serisi. Komedi, gerilim, dostluk.**
+**20 bölümlük 2D Shorts serisi. Komedi, gerilim, dostluk.**
 
 > Dört arkadaş bir peçeteye söz yazdı: "Kime çıkarsa çıksın, dörde böleriz."
 > O gece birine 400 milyon çıktı. Ve sustu.
@@ -27,10 +27,10 @@ Tako bunu ilk günden beri biliyordu ve kimseye söylemedi.
 ### 1. Peçete
 - **İlk saniye:** Kerem gece bir çatının kenarında, elinde para çantası. "Bu para hayatımı kurtaracak sandım."
 - **Hikâye:** Üç ay önce, yılbaşı gecesi. Dört arkadaş çay ocağında, herkesin bir bileti var. Tako atıyor: "Bana çıksa hepinize ev alırım!" Nazlı peçeteyi uzatıyor: "Yaz o zaman." Dördü imzalıyor. Çay devriliyor, herkes biletini kapıyor. Radyoda numaralar okunuyor. Kerem'in eli titremeye başlıyor.
-- **Son:** 400 milyon. Üç arkadaşı ona bakıyor: "Sende ne var?"
+- **Son:** 400 milyon. Üç arkadaşı ona bakıyor: "Sende ne var?" Kerem: "Boş." Masanın altında bileti sıkıyor.
 
 ### 2. Boş
-- **İlk saniye:** Kerem'in cebinde 400 milyon, ağzında tek kelime: "Boş."
+- **İlk saniye:** Kerem yatağından fırlıyor: "Mont nerede?!" 400 milyon o montun içinde. Sonra bir gece öncesine dönülür.
 - **Hikâye:** Yalan söylüyor. Selo biletini yırtıyor, Nazlı gülüp geçiyor. Tako ise elindeki bilete uzun uzun bakıyor, sonra Kerem'e. "Sağlık olsun kardeşim." Kerem eve koşuyor, bileti montunun astarına dikiyor.
 - **Son:** Sabah uyanıyor. Mont yok.
 
@@ -146,5 +146,7 @@ Tako bunu ilk günden beri biliyordu ve kimseye söylemedi.
 - Her bölüm tek başına da anlaşılır: ilk 5 saniyede tek cümlelik hatırlatma.
 - Gerçek piyango kurumu, marka ya da kulüp adı ve logosu kullanılmaz. Bilet almaya özendirilmez, hikâyenin dersi tersi.
 - Kan ve ağır küfür yok.
-- 3D kodla yapılır, `animasyon/kat13/dunya.js` temel alınır. Anlatım tek parça, duygulu (`kat13/oyun.py`).
+- 2D kodla çizilir (`dunya2d.js`). Kullanıcı 3D'yi göz yorucu buldu. Anlatım tek parça, ElevenLabs v3: Kerem Yunus Demir, Tako Can Celikay, Nazlı Gözde, radyo Doğa.
+- Bilet numaraları: kazanan 704 826 (çay dökülmeden önce Tako'nun önünde durur, bu da ipucu), sonra Tako'da 318 407, Selo'da 552 193, Nazlı'da 129 664.
+- Üretim: `kat13/oyun.py bilet/bolumN SES` → döküm `SES/stt.json` → `bolumN/anlatim.py SES` → `bolumN/ses.py` → `kat13/render.js ../bilet/bolumN KARELER` (FPS=30) → ffmpeg.
 - Tekrar kullanılacak mekânlar: çay ocağı (1, 2, 7, 15-18, 20), mahalle sokağı (3, 6, 12), villa (7-11, 13), çatı (1, 19, 20).
