@@ -152,7 +152,7 @@ Tako bunu ilk günden beri biliyordu ve kimseye söylemedi.
 
 ### 20. Çıksa Ne Yaparsın?
 - **İlk saniye:** Milyonlar şehrin üstüne yağıyor. Kerem bakmıyor bile, Tako'nun elini tutuyor.
-- **Hikâye:** Paranın çoğu gitmiş. Kalan az bir şey peçetenin üstünde dörde bölünüyor. Kerem eski patronundan özür diliyor. Çay ocağının tabelası değişiyor: "DÖRT BARDAK". Kerem: "Bilet senindi. Neden söylemedin?" Tako: "Para bana çıktı. Sen de bana çıksaydın da görseydim dedim."
+- **Hikâye:** Paranın çoğu gitmiş. Kalan az bir şey peçetenin üstünde dörde bölünüyor. Kerem eski patronundan özür diliyor. Çay ocağının tabelası değişiyor: "DÖRT BARDAK". Kerem: "Bilet senindi. Neden söylemedin?" Tako: "Söyleseydim parayı geri alırdım. Ben arkadaşımı geri istedim."
 - **Son:** Yine yılbaşı. Masada tek bir bilet. Kerem ağzını açıyor: "Bu sefer çıkarsa..." Üçü birden: "SUS!" Çay devriliyor. Radyo ilk numarayı okuyor. Kamera bilete iniyor: köşesinde çay lekesi. Ekran kararıyor.
 
 ---
