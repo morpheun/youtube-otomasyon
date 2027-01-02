@@ -32,7 +32,8 @@ Tako bunu ilk günden beri biliyordu ve kimseye söylemedi.
 ### 2. Boş
 - **İlk saniye:** Kerem yatağından fırlıyor: "Mont nerede?!" 400 milyon o montun içinde. Sonra bir gece öncesine dönülür.
 - **Hikâye:** Yalan söylüyor. Selo biletini yırtıyor, Nazlı gülüp geçiyor. Tako ise elindeki bilete uzun uzun bakıyor, sonra Kerem'e. "Sağlık olsun kardeşim." Kerem eve koşuyor, bileti montunun astarına dikiyor.
-- **Son:** Sabah uyanıyor. Mont yok.
+  Kapı aralığından Hacer Nine bakıyor (gizli ipucu, yazıyla söylenmez).
+- **Son:** Sabah uyanıyor. Mont yok. Askıda iki mandal var.
 
 ### 3. Eskici
 - **İlk saniye:** 400 milyon, bir el arabasının üstünde uzaklaşıyor.
@@ -148,5 +149,5 @@ Tako bunu ilk günden beri biliyordu ve kimseye söylemedi.
 - Kan ve ağır küfür yok.
 - 2D kodla çizilir (`dunya2d.js`). Kullanıcı 3D'yi göz yorucu buldu. Anlatım tek parça, ElevenLabs v3: Kerem Yunus Demir, Tako Can Celikay, Nazlı Gözde, radyo Doğa.
 - Bilet numaraları: kazanan 704 826 (çay dökülmeden önce Tako'nun önünde durur, bu da ipucu), sonra Tako'da 318 407, Selo'da 552 193, Nazlı'da 129 664.
-- Üretim: `kat13/oyun.py bilet/bolumN SES` → döküm `SES/stt.json` → `bolumN/anlatim.py SES` → `bolumN/ses.py` → `kat13/render.js ../bilet/bolumN KARELER` (FPS=30) → ffmpeg.
+- Üretim: `kat13/oyun.py bilet/bolumN SES` → döküm `SES/stt.json` → `bolumN/yer.json` (replik yerleri) → `anlatim.py bolumN SES` → `bolumN/ses.py` (`sesler.py` aletleri) → `kat13/render.js ../bilet/bolumN KARELER` (FPS=30) → ffmpeg. Ortak eşya ve mekânlar `ortak.js`, kapaklar `kapak/` (saniye N = YouTube, N.5 = Instagram), kapak videonun son 4 karesine konur.
 - Tekrar kullanılacak mekânlar: çay ocağı (1, 2, 7, 15-18, 20), mahalle sokağı (3, 6, 12), villa (7-11, 13), çatı (1, 19, 20).
